@@ -1,0 +1,5 @@
+{
+  "name": "Chrono Leap",
+  "description": "A side-scrolling puzzle platformer inspired by Braid, featuring time-manipulation mechanics. Navigate obstacles, avoid hazards, and hold Shift to rewind time.",
+  "requestFramePermissions": []
+}
